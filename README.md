@@ -1,7 +1,14 @@
 # קטלוג פעילויות רווחה למפקדי מילואים
 
-שכפול 1:1 של [kit-for-you.lovable.app](https://kit-for-you.lovable.app/) ב-HTML, CSS ו-JavaScript רגילים.
+שכפול של [kit-for-you.lovable.app](https://kit-for-you.lovable.app/) ב-HTML, CSS ו-JavaScript רגילים.
 אין React, אין Node ואין שלב build. פותחים את הקבצים ועורכים.
+
+התוכן והפונקציות זהים למקור. העיצוב חדש, בהשראת השפה העיצובית של [greeninvoice.co.il](https://www.greeninvoice.co.il/).
+
+## עיצוב
+
+- **צבעים, פינות וצללים:** משתנים בראש `css/styles.css` (`:root`). משנים במקום אחד וזה מתעדכן בכל האתר.
+- **גופנים:** Rubik לכותרות ו-Assistant לטקסט, מ-Google Fonts. האתר של greeninvoice משתמש בגופנים המסחריים Ping ו-Ploni. אם תרכשו רישיון, אפשר להוסיף אותם ב-`--font-heading` וב-`--font-body`.
 
 ## הרצה מקומית
 

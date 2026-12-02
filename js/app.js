@@ -150,7 +150,7 @@ ${DIVIDER}
     function show(type, message) {
       ensureRoot();
       const li = document.createElement("li");
-      li.className = "toast";
+      li.className = `toast toast--${type}`;
       li.setAttribute("role", "status");
       li.innerHTML =
         `<div class="toast-icon">${type === "error" ? ERROR_SVG : SUCCESS_SVG}</div>` +
