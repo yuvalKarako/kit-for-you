@@ -167,8 +167,10 @@ input::placeholder, textarea::placeholder { opacity: 1; color: #a9b6be; }
 .benefit-icon {
   width: 2.75rem; height: 2.75rem; margin: 0 auto 0.75rem; border-radius: var(--radius-tile);
   background-color: var(--green-soft); display: flex; align-items: center; justify-content: center;
-  font-size: 1.375rem; line-height: 1;
+  color: var(--green); transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
 }
+.benefit-icon svg { width: 1.375rem; height: 1.375rem; stroke-width: 1.75; }
+.benefit:hover .benefit-icon { background-color: var(--green-dark); color: var(--lime); }
 .benefit-title { font-family: var(--font-heading); font-weight: 700; font-size: 0.9375rem; line-height: 1.3; color: var(--green-dark); margin-bottom: 0.25rem; }
 .benefit-desc { font-size: 0.8125rem; line-height: 1.45; color: var(--muted); }
 
@@ -186,7 +188,8 @@ input::placeholder, textarea::placeholder { opacity: 1; color: #a9b6be; }
   .hero-desc { font-size: 1.125rem; }
   .benefits { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
   .benefit { padding: 1.5rem 1.25rem; }
-  .benefit-icon { width: 3.25rem; height: 3.25rem; font-size: 1.625rem; margin-bottom: 1rem; }
+  .benefit-icon { width: 3.25rem; height: 3.25rem; margin-bottom: 1rem; }
+  .benefit-icon svg { width: 1.625rem; height: 1.625rem; }
   .benefit-title { font-size: 1.0625rem; }
   .benefit-desc { font-size: 0.9375rem; }
 }
