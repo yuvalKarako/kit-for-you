@@ -760,7 +760,6 @@ input::placeholder, textarea::placeholder { opacity: 1; color: #a9b6be; }
 }
 .footer-links a:hover { color: var(--green); }
 .footer-links a:focus-visible { outline: none; box-shadow: var(--focus-ring); }
-.footer-copy { margin-top: 0.75rem; font-size: 0.8125rem; color: var(--muted-light); }
 
 /* ==========================================================================
    Legal pages
