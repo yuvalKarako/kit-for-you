@@ -22,6 +22,7 @@
      contactPerson    איש קשר (כמה אנשים: מפרידים ב-" / ")
      phone            טלפון (באותו סדר, מפרידים ב-" / ")
      highlightBadge   תגית אדומה מודגשת (אופציונלי)
+     trainingAids     true = תגית סגולה "אפשרות לעזרי הדרכה" והצגה ראשונה בקטגוריה
      category         מזהה הקטגוריה
    ========================================================================== */
 
@@ -463,7 +464,7 @@ const CATEGORIES = [
         "maxPrice": 3500,
         "category": "culture-events",
         "deliveryMode": "זמין בזום / פרונטלי",
-        "lecturer": "[הוסר]",
+        "trainingAids": true,
         "organization": "מכון מסע וצמיחה",
         "contactPerson": "מלכה אקסלרד",
         "phone": "050-499-9080"
@@ -691,7 +692,7 @@ const CATEGORIES = [
         "price": 2000,
         "category": "lectures",
         "deliveryMode": "זמין בזום / פרונטלי",
-        "lecturer": "[הוסר]",
+        "trainingAids": true,
         "organization": "מכון מסע וצמיחה",
         "contactPerson": "מלכה אקסלרד",
         "phone": "050-499-9080"
@@ -1072,7 +1073,7 @@ const CATEGORIES = [
         "price": 2000,
         "category": "workshops",
         "deliveryMode": "זמין בזום / פרונטלי",
-        "lecturer": "[הוסר]",
+        "trainingAids": true,
         "organization": "מכון מסע וצמיחה",
         "contactPerson": "מלכה אקסלרד",
         "phone": "050-499-9080",
@@ -1087,7 +1088,7 @@ const CATEGORIES = [
         "price": 2000,
         "category": "workshops",
         "deliveryMode": "זמין בזום / פרונטלי",
-        "lecturer": "[הוסר]",
+        "trainingAids": true,
         "organization": "מכון מסע וצמיחה",
         "contactPerson": "מלכה אקסלרד",
         "phone": "050-499-9080",
@@ -1102,7 +1103,7 @@ const CATEGORIES = [
         "price": 2000,
         "category": "workshops",
         "deliveryMode": "זמין בזום / פרונטלי",
-        "lecturer": "[הוסר]",
+        "trainingAids": true,
         "organization": "מכון מסע וצמיחה",
         "contactPerson": "מלכה אקסלרד",
         "phone": "050-499-9080",
@@ -1117,7 +1118,7 @@ const CATEGORIES = [
         "price": 2000,
         "category": "workshops",
         "deliveryMode": "זמין בזום / פרונטלי",
-        "lecturer": "[הוסר]",
+        "trainingAids": true,
         "organization": "מכון מסע וצמיחה",
         "contactPerson": "מלכה אקסלרד",
         "phone": "050-499-9080"

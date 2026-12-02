@@ -434,7 +434,7 @@ ${DIVIDER}
     html += `<div class="chips">`;
     if (a.highlightBadge) {
       html += `<div class="chip chip--highlight">${icon("sparkles")}<span>${esc(a.highlightBadge)}</span></div>`;
-    } else if (a.lecturer === "[הוסר]") {
+    } else if (a.trainingAids) {
       html += `<div class="chip chip--purple">${icon("gift")}<span>אפשרות לעזרי הדרכה</span></div>`;
     }
     html += `<div class="chip">${icon("clock")}<span>${esc(a.duration)}</span></div>`;
@@ -495,7 +495,7 @@ ${DIVIDER}
 
   function categoryHtml(category) {
     const rank = (a) =>
-      a.lecturer === "[הוסר]" ? 0
+      a.trainingAids ? 0
         : a.id === "eureka-mabua" ? 1
           : category.id === "workshops" && a.organization === "מכון מבוע" ? 2
             : 3;
